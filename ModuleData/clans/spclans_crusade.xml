@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Factions>
+
+  <Faction id="clan_crusade_2"
+    name="{=clan_crusade_2.name}Hauteville-Antioch" />   
+
+</Factions>
