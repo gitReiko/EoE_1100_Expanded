@@ -1,5 +1,5 @@
 
-### Version 1.1.2 for EoE 1100 1.4.8
+### Version 1.1.4 for EoE 1100 1.5.7
 
 ### Summary
 
@@ -9,7 +9,7 @@ Official submod for EoE 1100, which extends EoE with new features that increase 
 
 ### Update 1.1.4
 
-- Hauteville clans rename
+- Hauteville clans rename for Bellum Civile submod
 
 ### New features
 
@@ -40,9 +40,10 @@ Discuss mod, make suggestions, and much more on the Discord channel.
 
 1. [Harmony](https://www.nexusmods.com/mountandblade2bannerlord/mods/2006)
 2. Native, Sandbox, etc
-3. ANY OTHER MODS (including Erik's dependencies)
-4. [Empires of Europe 1100](https://www.nexusmods.com/mountandblade2bannerlord/mods/4867)
-5. [Europe 1100 Expanded](https://www.nexusmods.com/mountandblade2bannerlord/mods/10136)
+3. EoE 1100 Bellum Civile (optional)
+4. ANY OTHER MODS
+5. [Empires of Europe 1100](https://www.nexusmods.com/mountandblade2bannerlord/mods/4867)
+6. [Europe 1100 Expanded](https://www.nexusmods.com/mountandblade2bannerlord/mods/10136)
 
 ### Erik's Troops
 
